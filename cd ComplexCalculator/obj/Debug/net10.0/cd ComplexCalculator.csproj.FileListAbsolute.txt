@@ -1,0 +1,14 @@
+C:\Users\МАНЯ\Desktop\cd ComplexCalculator\bin\Debug\net10.0\cd ComplexCalculator.exe
+C:\Users\МАНЯ\Desktop\cd ComplexCalculator\bin\Debug\net10.0\cd ComplexCalculator.deps.json
+C:\Users\МАНЯ\Desktop\cd ComplexCalculator\bin\Debug\net10.0\cd ComplexCalculator.runtimeconfig.json
+C:\Users\МАНЯ\Desktop\cd ComplexCalculator\bin\Debug\net10.0\cd ComplexCalculator.dll
+C:\Users\МАНЯ\Desktop\cd ComplexCalculator\bin\Debug\net10.0\cd ComplexCalculator.pdb
+C:\Users\МАНЯ\Desktop\cd ComplexCalculator\obj\Debug\net10.0\cd ComplexCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\МАНЯ\Desktop\cd ComplexCalculator\obj\Debug\net10.0\cd ComplexCalculator.AssemblyInfoInputs.cache
+C:\Users\МАНЯ\Desktop\cd ComplexCalculator\obj\Debug\net10.0\cd ComplexCalculator.AssemblyInfo.cs
+C:\Users\МАНЯ\Desktop\cd ComplexCalculator\obj\Debug\net10.0\cd ComplexCalculator.csproj.CoreCompileInputs.cache
+C:\Users\МАНЯ\Desktop\cd ComplexCalculator\obj\Debug\net10.0\cd ComplexCalculator.dll
+C:\Users\МАНЯ\Desktop\cd ComplexCalculator\obj\Debug\net10.0\refint\cd ComplexCalculator.dll
+C:\Users\МАНЯ\Desktop\cd ComplexCalculator\obj\Debug\net10.0\cd ComplexCalculator.pdb
+C:\Users\МАНЯ\Desktop\cd ComplexCalculator\obj\Debug\net10.0\cd ComplexCalculator.genruntimeconfig.cache
+C:\Users\МАНЯ\Desktop\cd ComplexCalculator\obj\Debug\net10.0\ref\cd ComplexCalculator.dll
